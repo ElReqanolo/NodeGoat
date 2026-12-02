@@ -25,3 +25,6 @@ report*.html
 # Obsidian
 .obsidian/workspace*.json
 .obsidian/cache
+
+# Graphify
+graphify-out/
